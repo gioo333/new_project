@@ -1,0 +1,276 @@
+.st_div_0 {
+    border: 2px solid black;
+    margin: 500px 700px;
+}
+
+.st_h_0 {
+    font-size: 2em;
+    font-style: normal;
+    margin: 100px 10px;
+}
+
+.st_h_1 {
+    font-size: 2em;
+    font-style: italic;
+    margin: 10px 10px;
+}
+
+.st_h_2 {
+    font-size: 2em;
+    font-style: oblique;
+    margin: 100px 10px;
+}
+
+.st_div_1 {
+    background-color: yellowgreen;
+    border: solid 2px black;
+    margin: 500px 500px;
+
+}
+
+.st_h2_0 {
+    font-size: 2em;
+    margin: auto;
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 50px;
+
+}
+
+.st_h2_1 {
+    font-size: 1em;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 150px;
+
+    
+}
+
+.st_h3_1 {
+    font-size: 3em;
+    margin: auto;
+    text-align: end;
+    color: red; 
+    margin: 150px 120px;
+}
+
+.st_h2_3 {
+    font-size: 2em;
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 150px;
+
+}
+
+.st_h3_2 {
+    font-size: 2em;
+    margin: auto;
+    text-align: end;
+    margin: 100px 50px;
+}
+
+.st_h3_3 {
+    font-size: 1em;
+    margin: auto;
+    margin: 20px;
+}
+
+.new {
+    border: solid red 3px;
+    background-color: red;
+    margin-bottom: 50px;
+    margin-left: 20px;
+    margin-right: 50px;
+    
+}
+
+.new_1 {
+    border: solid blue 3px;
+    background-color: blue;
+    margin-bottom: 50px;
+    margin-left: 20px;
+    margin-right: 50px;
+    
+}
+
+.style {
+    text-decoration: overline;
+    margin: 20px;
+}
+
+.style1 {
+    text-decoration: line-through;
+    margin: 20px;
+}
+
+.style2 {
+    text-decoration: underline;
+    margin: 20px;
+    margin-bottom: 200px;
+}
+
+.st_div_3 {
+    
+    border: solid 2px black;
+    margin: 500px 500px;
+
+}
+
+.vid {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 50px;
+    
+}
+
+.vid1 {
+    letter-spacing: 10px;
+}
+
+.b {
+    border: blue  5px;
+    border-style: dotted;
+    margin: 20px;
+}
+
+.b1 {
+    border: blue  5px;
+    border-style: dashed;
+    margin: 20px;
+}
+
+.b2 {
+    border: blue  5px;
+    border-style: solid;
+    margin: 20px;
+}
+
+.b3 {
+    border: blue  5px;
+    border-style: double;
+    margin: 20px;
+}
+
+.b4 {
+    border: blue  5px;
+    border-style: groove;
+    margin: 20px;
+}
+
+.b5 {
+    border: blue 5px;
+    border-style: ridge;
+    margin: 20px;
+}
+
+.b6 {
+    border: blue  5px;
+    border-style: inset;
+    margin: 20px;
+}
+
+.b7 {
+    border: blue  5px;
+    border-style: outset;
+    margin: 20px;
+}
+
+.b8 {
+    border: blue  5px;
+    border-style: none;
+    margin: 20px;
+}
+
+.b9 {
+    border: blue  5px;
+    border-style: hidden;
+    margin: 20px;
+}
+
+.rad {
+    border-radius: 15px;
+    margin: 150px;
+    background-color: brown;
+    text-align: center;
+}
+
+.rad1 {
+    border-radius: 15px;
+    margin: 150px;
+    border: 3px solid black;
+    text-align: center;
+}
+
+.rad2 {
+    border-radius: 15px;
+    margin: 150px;
+    background-image: url(image/download\ \(1\).jpg);
+    text-align: center;
+}
+
+.rad3 {
+    border-radius: 15px 50px 30px 5px;
+    margin: 100px;
+    background-color: brown;
+    text-align: center;
+    font-size: 30px;
+    color: brown;
+}
+
+.rad4 {
+    border-radius: 15px 50px 30px;
+    margin: 100px;
+    background-color: brown;
+    text-align: center;
+    font-size: 30px;
+    color: brown;
+}
+
+.rad5 {
+    border-radius: 15px 50px ;
+    margin: 100px;
+    background-color: brown;
+    text-align: center;
+    font-size: 30px;
+    color: brown;
+}
+
+.tt {
+    margin: 80px;
+}
+
+.tt1 {
+    margin: 100px;
+}
+
+.rad6 {
+    border-radius: 50px/15px;
+    margin: 100px;
+    background-color: brown;
+    text-align: center;
+    font-size: 30px;
+    color: brown;
+}
+
+.rad7 {
+    border-radius: 15px/50px;
+    margin: 100px;
+    background-color: brown;
+    text-align: center;
+    font-size: 30px;
+    color: brown;
+}
+
+.rad8 {
+    border-radius: 50%;
+    margin: 100px;
+    background-color: brown;
+    text-align: center;
+    font-size: 30px;
+    color: brown;
+}
+
+
+
